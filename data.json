@@ -1,0 +1,209 @@
+{
+  "globalStats": {
+    "totalCases": 676000000,
+    "totalRecovered": 645000000,
+    "totalDeaths": 6900000,
+    "totalVaccinated": 5300000000,
+    "lastUpdated": "2023-10-15T10:30:00Z"
+  },
+  "indonesiaStats": {
+    "totalCases": 6700000,
+    "totalRecovered": 6500000,
+    "totalDeaths": 160000,
+    "totalVaccinated": 200000000,
+    "activeCases": 40000,
+    "lastUpdated": "2023-10-15T10:30:00Z"
+  },
+  "symptoms": [
+    {
+      "id": 1,
+      "category": "common",
+      "title": "Demam",
+      "description": "Suhu tubuh di atas 38°C yang muncul tiba-tiba",
+      "severity": "ringan",
+      "icon": "fas fa-thermometer-full"
+    },
+    {
+      "id": 2,
+      "category": "common",
+      "title": "Batuk Kering",
+      "description": "Batuk tanpa dahak yang terus-menerus dan sulit dikendalikan",
+      "severity": "ringan",
+      "icon": "fas fa-lungs"
+    },
+    {
+      "id": 3,
+      "category": "common",
+      "title": "Kelelahan",
+      "description": "Rasa lelah yang tidak biasa dan berlebihan meski sudah beristirahat",
+      "severity": "ringan",
+      "icon": "fas fa-tired"
+    },
+    {
+      "id": 4,
+      "category": "common",
+      "title": "Hilang Indera Perasa/Penciuman",
+      "description": "Kehilangan kemampuan mengecap atau mencium secara tiba-tiba",
+      "severity": "ringan",
+      "icon": "fas fa-smile"
+    },
+    {
+      "id": 5,
+      "category": "common",
+      "title": "Sakit Tenggorokan",
+      "description": "Rasa sakit atau gatal di tenggorokan saat menelan",
+      "severity": "ringan",
+      "icon": "fas fa-head-side-cough"
+    },
+    {
+      "id": 6,
+      "category": "serious",
+      "title": "Sesak Napas",
+      "description": "Kesulitan bernapas atau napas pendek bahkan saat beristirahat",
+      "severity": "berat",
+      "icon": "fas fa-wind"
+    },
+    {
+      "id": 7,
+      "category": "serious",
+      "title": "Nyeri Dada",
+      "description": "Tekanan atau rasa sakit yang terus-menerus di dada",
+      "severity": "berat",
+      "icon": "fas fa-heartbeat"
+    },
+    {
+      "id": 8,
+      "category": "serious",
+      "title": "Kebingungan",
+      "description": "Kesulitan berpikir, fokus, atau merasa bingung tiba-tiba",
+      "severity": "berat",
+      "icon": "fas fa-brain"
+    }
+  ],
+  "preventions": [
+    {
+      "id": 1,
+      "title": "Pakai Masker dengan Benar",
+      "description": "Selalu gunakan masker yang menutupi hidung dan mulut saat berada di luar rumah atau berinteraksi dengan orang lain.",
+      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "importance": "sangat tinggi"
+    },
+    {
+      "id": 2,
+      "title": "Cuci Tangan Rutin",
+      "description": "Cuci tangan dengan sabun dan air mengalir selama minimal 20 detik, terutama setelah dari luar, sebelum makan, dan setelah batuk/bersin.",
+      "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "importance": "sangat tinggi"
+    },
+    {
+      "id": 3,
+      "title": "Jaga Jarak Fisik",
+      "description": "Jaga jarak minimal 1 meter dengan orang lain, hindari kerumunan, tempat ramai, dan ruangan tertutup dengan ventilasi buruk.",
+      "image": "https://images.unsplash.com/photo-1583324113626-70df0f4deaab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "importance": "sangat tinggi"
+    },
+    {
+      "id": 4,
+      "title": "Vaksinasi Lengkap",
+      "description": "Dapatkan vaksin COVID-19 sesuai dengan jadwal yang ditetapkan termasuk dosis booster untuk meningkatkan kekebalan tubuh.",
+      "image": "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "importance": "sangat tinggi"
+    },
+    {
+      "id": 5,
+      "title": "Hindari Menyentuh Wajah",
+      "description": "Hindari menyentuh mata, hidung, dan mulut dengan tangan yang belum dicuci untuk mencegah virus masuk ke tubuh.",
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "importance": "tinggi"
+    },
+    {
+      "id": 6,
+      "title": "Etika Batuk & Bersin",
+      "description": "Tutup mulut dan hidung dengan siku terlipat atau tisu saat batuk/bersin. Segera buang tisu dan cuci tangan.",
+      "image": "https://images.unsplash.com/photo-1584302179602-e9e5f10d7c1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "importance": "tinggi"
+    }
+  ],
+  "vaccines": [
+    {
+      "id": 1,
+      "name": "Sinovac (CoronaVac)",
+      "manufacturer": "Sinovac Biotech, China",
+      "efficacy": "65%",
+      "doses": 2,
+      "interval": "14-28 hari",
+      "storage": "2-8°C",
+      "approvedInIndonesia": true
+    },
+    {
+      "id": 2,
+      "name": "AstraZeneca",
+      "manufacturer": "University of Oxford & AstraZeneca",
+      "efficacy": "76%",
+      "doses": 2,
+      "interval": "8-12 minggu",
+      "storage": "2-8°C",
+      "approvedInIndonesia": true
+    },
+    {
+      "id": 3,
+      "name": "Pfizer-BioNTech",
+      "manufacturer": "Pfizer & BioNTech",
+      "efficacy": "95%",
+      "doses": 2,
+      "interval": "21 hari",
+      "storage": "-70°C",
+      "approvedInIndonesia": true
+    },
+    {
+      "id": 4,
+      "name": "Moderna",
+      "manufacturer": "Moderna, USA",
+      "efficacy": "94%",
+      "doses": 2,
+      "interval": "28 hari",
+      "storage": "-20°C",
+      "approvedInIndonesia": true
+    }
+  ],
+  "contactInfo": {
+    "hotline": "119",
+    "website": "https://covid19.go.id",
+    "email": "info@covid19.go.id",
+    "socialMedia": {
+      "twitter": "@KemenkesRI",
+      "instagram": "@kemenkes_ri",
+      "facebook": "Kementerian Kesehatan RI"
+    }
+  },
+  "hospitals": [
+    {
+      "id": 1,
+      "name": "RSUP Dr. Sardjito",
+      "city": "Yogyakarta",
+      "phone": "(0274) 631190",
+      "type": "Rumah Sakit Rujukan Nasional"
+    },
+    {
+      "id": 2,
+      "name": "RSUP Dr. Hasan Sadikin",
+      "city": "Bandung",
+      "phone": "(022) 2034955",
+      "type": "Rumah Sakit Rujukan Nasional"
+    },
+    {
+      "id": 3,
+      "name": "RSUP Dr. Kariadi",
+      "city": "Semarang",
+      "phone": "(024) 8444343",
+      "type": "Rumah Sakit Rujukan Nasional"
+    },
+    {
+      "id": 4,
+      "name": "RSUP Dr. Wahidin Sudirohusodo",
+      "city": "Makassar",
+      "phone": "(0411) 584677",
+      "type": "Rumah Sakit Rujukan Nasional"
+    }
+  ]
+}

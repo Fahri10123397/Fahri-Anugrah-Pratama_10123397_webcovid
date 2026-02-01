@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chepawpaw Info - Informasi Kesehatan COVID-19</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <i class="fas fa-shield-virus"></i>
+                <h2>Chepawpaw Info</h2>
+            </div>
+            <div class="loading-spinner"></div>
+            <p>Memuat informasi COVID-19...</p>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-shield-virus"></i>
+                <h1>Chepawpaw <span>Info</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#beranda" class="active">Beranda</a></li>
+                    <li><a href="#gejala">Gejala</a></li>
+                    <li><a href="#pencegahan">Pencegahan</a></li>
+                    <li><a href="#statistik">Statistik</a></li>
+                    <li><a href="#vaksin">Vaksin</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="beranda" class="hero">
+            <div class="hero-content">
+                <h2>Informasi Terpercaya tentang COVID-19</h2>
+                <p>Dapatkan informasi akurat tentang pencegahan, gejala, dan penanganan COVID-19 untuk melindungi diri dan keluarga.</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-icon">
+                            <i class="fas fa-globe-asia"></i>
+                        </div>
+                        <div>
+                            <h3 id="hero-global-cases">676M</h3>
+                            <p>Kasus Global</p>
+                        </div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div>
+                            <h3 id="hero-global-recovered">645M</h3>
+                            <p>Sembuh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <a href="#pencegahan" class="btn primary">Tips Pencegahan</a>
+                    <a href="#statistik" class="btn secondary">Lihat Statistik</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="COVID-19 Prevention">
+            </div>
+        </section>
+
+        <section id="gejala" class="section">
+            <h2 class="section-title"><i class="fas fa-thermometer-half"></i> Gejala COVID-19</h2>
+            <div class="section-subtitle">Kenali gejala-gejala COVID-19 untuk penanganan yang tepat</div>
+            <div class="symptoms-container" id="symptoms-list">
+                <!-- Gejala akan dimuat dari JavaScript -->
+            </div>
+        </section>
+
+        <section id="pencegahan" class="section">
+            <h2 class="section-title"><i class="fas fa-hands-wash"></i> Pencegahan COVID-19</h2>
+            <div class="section-subtitle">Langkah-langkah penting untuk mencegah penularan</div>
+            <div class="prevention-container" id="prevention-list">
+                <!-- Tips pencegahan akan dimuat dari JavaScript -->
+            </div>
+        </section>
+
+        <section id="statistik" class="section">
+            <h2 class="section-title"><i class="fas fa-chart-line"></i> Statistik COVID-19</h2>
+            <div class="section-subtitle">Data terkini perkembangan pandemi</div>
+            <div class="stats-container">
+                <div class="stats-card">
+                    <div class="stats-icon global">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3>Kasus Global</h3>
+                    <div class="stats-value" id="global-cases">676M</div>
+                    <p>Total kasus di seluruh dunia</p>
+                </div>
+                <div class="stats-card">
+                    <div class="stats-icon recovered">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Sembuh</h3>
+                    <div class="stats-value" id="global-recovered">645M</div>
+                    <p>Total pasien yang sembuh</p>
+                </div>
+                <div class="stats-card">
+                    <div class="stats-icon death">
+                        <i class="fas fa-skull-crossbones"></i>
+                    </div>
+                    <h3>Meninggal</h3>
+                    <div class="stats-value" id="global-deaths">6.9M</div>
+                    <p>Total kematian global</p>
+                </div>
+                <div class="stats-card">
+                    <div class="stats-icon vaccine">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3>Vaksinasi</h3>
+                    <div class="stats-value" id="global-vaccinated">5.3B</div>
+                    <p>Orang yang telah divaksin</p>
+                </div>
+            </div>
+            <div class="chart-container">
+                <h3>Perkembangan Kasus di Indonesia (2023)</h3>
+                <canvas id="covidChart"></canvas>
+            </div>
+            <div class="data-source">
+                <p><i class="fas fa-database"></i> Data diperbarui: <span id="last-updated">15 Oktober 2023</span></p>
+            </div>
+        </section>
+
+        <section id="vaksin" class="section">
+            <h2 class="section-title"><i class="fas fa-syringe"></i> Informasi Vaksin</h2>
+            <div class="section-subtitle">Vaksinasi untuk melindungi diri dan mencapai herd immunity</div>
+            <div class="vaccine-info">
+                <div class="vaccine-card">
+                    <div class="vaccine-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Manfaat Vaksinasi</h3>
+                    <ul>
+                        <li>Mengurangi risiko terinfeksi virus</li>
+                        <li>Memperkecil kemungkinan gejala berat</li>
+                        <li>Membantu mencapai kekebalan kelompok</li>
+                        <li>Melindungi orang yang tidak bisa divaksin</li>
+                    </ul>
+                </div>
+                <div class="vaccine-card">
+                    <div class="vaccine-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Jenis Vaksin</h3>
+                    <ul id="vaccine-list">
+                        <!-- Daftar vaksin akan dimuat dari JavaScript -->
+                    </ul>
+                </div>
+                <div class="vaccine-card">
+                    <div class="vaccine-icon">
+                        <i class="fas fa-hand-holding-medical"></i>
+                    </div>
+                    <h3>Tahapan Vaksinasi</h3>
+                    <ol>
+                        <li>Pendaftaran via aplikasi/website</li>
+                        <li>Screening kesehatan</li>
+                        <li>Penyuntikan dosis pertama</li>
+                        <li>Observasi 15-30 menit</li>
+                        <li>Penyuntikan dosis kedua (jika diperlukan)</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="section">
+            <h2 class="section-title"><i class="fas fa-headset"></i> Kontak & Bantuan</h2>
+            <div class="section-subtitle">Hubungi kami untuk informasi dan bantuan lebih lanjut</div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Hotline COVID-19</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>119</h4>
+                            <p>Hotline darurat COVID-19</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-hospital"></i>
+                        <div>
+                            <h4>Fasilitas Kesehatan</h4>
+                            <p>RS rujukan COVID-19 di seluruh Indonesia</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-info-circle"></i>
+                        <div>
+                            <h4>Situs Resmi</h4>
+                            <p>covid19.go.id</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Pertanyaan tentang COVID-19?</h3>
+                    <form id="questionForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" required placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="nama@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="question">Pertanyaan Anda</label>
+                            <textarea id="question" rows="4" required placeholder="Tulis pertanyaan Anda tentang COVID-19..."></textarea>
+                        </div>
+                        <button type="submit" class="btn primary">Kirim Pertanyaan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-shield-virus"></i>
+                    <h3>Chepawpaw Info</h3>
+                    <p>Informasi terpercaya tentang kesehatan selama pandemi</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Tautan Cepat</h4>
+                    <ul>
+                        <li><a href="#gejala">Gejala</a></li>
+                        <li><a href="#pencegahan">Pencegahan</a></li>
+                        <li><a href="#statistik">Statistik</a></li>
+                        <li><a href="#vaksin">Vaksin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p>&copy; 2023 Chepawpaw Info. Semua hak dilindungi.</p>
+                </div>
+            </div>
+            <div class="footer-disclaimer">
+                <p><i class="fas fa-exclamation-triangle"></i> Situs ini hanya untuk tujuan informasi. Untuk diagnosis dan perawatan medis, konsultasikan dengan tenaga kesehatan profesional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Button -->
+    <div class="chatbot-button" id="chatbotButton">
+        <i class="fas fa-comment-medical"></i>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbotWidget">
+        <div class="chatbot-header">
+            <h4><i class="fas fa-robot"></i> Chatbot COVID-19</h4>
+            <button class="chatbot-close" id="chatbotClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="chatbot-message bot">
+                <p>Halo! Saya Chatbot COVID-19 dari Chepawpaw Info. Ada yang bisa saya bantu?</p>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Ketik pesan Anda...">
+            <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
